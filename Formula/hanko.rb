@@ -5,17 +5,17 @@
 class Hanko < Formula
   desc "Per-folder Git identity, SSH key and gh/glab login"
   homepage "https://github.com/Pandoras-Calculator/hanko"
-  version "0.6.0"
-  license "MIT"
+  version "0.7.0"
+  license "Apache-2.0"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/Pandoras-Calculator/hanko/releases/download/v0.6.0/hanko-0.6.0-aarch64-apple-darwin.tar.gz"
-    sha256 "2f9b6ef08ae7a88a094e9197f50f18deee1ebc3b248e9537eaaab47ebf82871b"
+    url "https://github.com/Pandoras-Calculator/hanko/releases/download/v0.7.0/hanko-0.7.0-aarch64-apple-darwin.tar.gz"
+    sha256 "77b65311d1c72efbed7af04885af577f4fdf92f229ca1d2478d0426a3475ae26"
   else
-    url "https://github.com/Pandoras-Calculator/hanko/releases/download/v0.6.0/hanko-0.6.0-x86_64-apple-darwin.tar.gz"
-    sha256 "189b743c20fb1e47e7bce3a0faf53abf922e1fc5abfc528a890e43d1dff424a3"
+    url "https://github.com/Pandoras-Calculator/hanko/releases/download/v0.7.0/hanko-0.7.0-x86_64-apple-darwin.tar.gz"
+    sha256 "0216f4a8e93e215d37823549e155d53a2d05326f9b6a47fa3fc575fea30c67af"
   end
 
   def install
